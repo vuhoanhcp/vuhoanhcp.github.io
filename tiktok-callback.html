@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>TikTok callback</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6}</style></head><body>
+<h1 id="t">Đã nhận mã từ TikTok</h1>
+<p id="m">Chép <b>nguyên địa chỉ</b> trên thanh trình duyệt (có <code>?code=...</code>) rồi dán vào cửa sổ lệnh <code>npm run tiktok:auth</code>.</p>
+<script>
+var q=new URLSearchParams(location.search);
+if(q.get("error")){document.getElementById("t").textContent="TikTok báo lỗi";document.getElementById("m").textContent=q.get("error")+": "+(q.get("error_description")||"");}
+else if(!q.get("code")){document.getElementById("t").textContent="NeoLifeTV Stats";document.getElementById("m").textContent="Trang này chỉ dùng khi đăng nhập TikTok.";}
+</script>
+</body></html>
